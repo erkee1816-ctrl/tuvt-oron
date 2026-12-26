@@ -1,0 +1,8 @@
+{
+  "name": "Remix ТӨВ ОРБИТОН",
+  "description": "Төвийн хүчний хөдөлгөөний интерактив сургалт, томьёоны алхамчилсан гаргалгаа, 6 шаттай пуужин угсрах тавцан ба RK4 орбитын лаборатори.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
